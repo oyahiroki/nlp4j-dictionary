@@ -1,0 +1,3 @@
+{"surface":"X-001","id":"P00001","lang":"ja","aliases":["Ｘ－００１","X001"],"tags":["製品名","電子機器"],"upos":"PROPN","description":"法人向け端末の初代モデル","attributes":{"series":"X","generation":1}}
+{"surface":"X-002","id":"P00002","lang":"ja","aliases":["Ｘ－００２","X002"],"tags":["製品名"],"attributes":{"series":"X","generation":2}}
+{"surface":"電源が入らない","tags":["不具合現象"]}

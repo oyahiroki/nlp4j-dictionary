@@ -1,0 +1,5 @@
+{"surface":"情報処理","lang":"ja","reading":"ジョウホウショリ","tags":["科目"],"upos":"NOUN"}
+{"surface":"自然言語処理","aliases":["NLP","Natural Language Processing"],"tags":["技術用語"]}
+{"surface":"SAKURA","tags":["社内システム"],"description":"勤怠管理システム"}
+{"surface":"Java","id":"language:java","tags":["プログラミング言語"]}
+{"surface":"Java","id":"island:java","tags":["地名"]}
